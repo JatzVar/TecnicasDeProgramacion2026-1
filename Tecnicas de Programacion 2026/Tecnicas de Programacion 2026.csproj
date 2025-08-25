@@ -1,0 +1,31 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net8.0</TargetFramework>
+    <RootNamespace>Tecnicas_de_Programacion_2026</RootNamespace>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <Compile Remove="Cuadrado.cs" />
+    <Compile Remove="CuadradoH.cs" />
+    <Compile Remove="Factorial.cs" />
+    <Compile Remove="MainCalculadora.cs" />
+    <Compile Remove="OH.cs" />
+    <Compile Remove="Persona.cs" />
+    <Compile Remove="Rectangulo.cs" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <None Include="Cuadrado.cs" />
+    <None Include="CuadradoH.cs" />
+    <None Include="Factorial.cs" />
+    <None Include="MainCalculadora.cs" />
+    <None Include="OH.cs" />
+    <None Include="Persona.cs" />
+    <None Include="Rectangulo.cs" />
+  </ItemGroup>
+
+</Project>
